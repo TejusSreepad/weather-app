@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-slate-900 antialiased;
+  }
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@keyframes hmd-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes hmd-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes hmd-sheet {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-rise {
+  animation: hmd-rise 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.animate-fade {
+  animation: hmd-fade 0.28s ease both;
+}
+
+.animate-sheet {
+  animation: hmd-sheet 0.3s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.animate-rise:nth-of-type(2) {
+  animation-delay: 0.06s;
+}
+
+.animate-rise:nth-of-type(3) {
+  animation-delay: 0.12s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise,
+  .animate-fade,
+  .animate-sheet {
+    animation: none;
+  }
+}

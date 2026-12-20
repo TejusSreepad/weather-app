@@ -2,16 +2,23 @@
   "name": "hows-my-day",
   "version": "1.0.0",
   "private": true,
+  "description": "How's My Day — what to wear and how to commute, based on today's weather.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "test": "node --test lib/recommend.test.js"
+    "start": "next start"
   },
   "dependencies": {
-    "next": "14.2.15",
-    "react": "18.3.1",
-    "react-dom": "18.3.1"
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
-  "type": "module"
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5.9.0"
+  }
 }
